@@ -8,3 +8,9 @@
   --color-bg: #ffffff;
   --color-text: #0f172a;
 }
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}

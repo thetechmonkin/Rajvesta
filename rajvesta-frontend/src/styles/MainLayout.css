@@ -1,0 +1,123 @@
+/* Import Google Fonts to match the screenshot */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;600;700&display=swap');
+
+.banner-section {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Covers most of the screen like the screenshot */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* --- Image Styling --- */
+.banner-image-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.banner-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Ensures image covers the area without stretching */
+  object-position: center;
+}
+
+/* --- Text Content Styling --- */
+.banner-content {
+  position: relative;
+  z-index: 10; /* Places text above image */
+  max-width: 800px;
+  padding: 0 20px;
+  color: #333; /* Dark grey text */
+}
+
+.banner-subtitle {
+  display: block;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: #4a4a4a;
+  margin-bottom: -10px; /* Pulls the title closer */
+}
+
+.banner-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 600;
+  margin: 0 0 1.5rem 0;
+  color: #2c2c2c;
+  line-height: 1.2;
+}
+
+.banner-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 2.5rem;
+  font-weight: 500;
+}
+
+/* --- Button Styling --- */
+.banner-btn {
+  background-color: #D4A373; /* The exact Gold/Tan color */
+  color: white;
+  border: none;
+  padding: 14px 40px;
+  font-size: 1rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600; /* Semi-bold */
+  border-radius: 8px; /* Soft rounded corners */
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(212, 163, 115, 0.4); /* Soft glow shadow */
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.banner-btn:hover {
+  background-color: #c59260;
+  transform: translateY(-2px);
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+  .banner-section {
+    /* Reduce height slightly on mobile to prevent extreme zooming */
+    height: 70vh; 
+  }
+
+  .banner-image {
+    /* This is the KEY FIX. 
+       '15%' forces the camera to pan to the left side of the image.
+       'center' keeps it vertically aligned. 
+    */
+    object-position: 2% center !important; 
+  }
+
+  .banner-content {
+    /* Move text down slightly so it doesn't cover the Elephant's face */
+    padding-top: 150px; 
+    justify-content: flex-end;
+  }
+
+  .banner-title {
+    font-size: 2.5rem;
+    line-height: 1.1;
+  }
+  
+  .banner-subtitle {
+    font-size: 1.5rem;
+  }
+
+  /* Optional: Make text slightly darker or add a shadow for readability 
+     since the left side of the image might be brighter */
+  .banner-description {
+     font-weight: 600;
+     color: #222;
+  }
+}
