@@ -1,4 +1,5 @@
 import Header from "./components/layouts/Header";
+import Footer from "./components/layouts/Footer";
 import Home from "./pages/Home";
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
     <>
       <Header />
       <Home />
+      <Footer />
     </>
   )
 }
