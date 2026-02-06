@@ -1,11 +1,14 @@
+import { useState } from 'react';
 import bannerImg from '../../assets/images/banner.png'
 import '../../styles/MainLayout.css';
 import PackageCard from '../common/PackageCard';
+import BookingModal from '../ui/BookingModal';
 import '../../styles/Packages.css';
 
 
 const MainLayout = () => {
   const packages = window.appConfig.CHAR_DHAM_PACKAGES;
+  const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
     <div className="main-layout">
@@ -22,7 +25,7 @@ const MainLayout = () => {
             <p className="banner-description">
               {window.appConfig.HOME_PAGE.SLOGAN_LINE1} <br /> {window.appConfig.HOME_PAGE.SLOGAN_LINE2}
             </p>
-            <button className="banner-btn">Enquire Now</button>
+            <button className="banner-btn" onClick={() => setIsModalOpen(true)}>Enquire Now</button>
         </div>
       </section>
 
@@ -45,6 +48,13 @@ const MainLayout = () => {
           </div>
         </div>
       </section>
+
+      {/* Booking Modal - for banner enquire button */}
+      <BookingModal
+        isOpen={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
+        packageId={null}
+      />
     </div>
   )
 }
