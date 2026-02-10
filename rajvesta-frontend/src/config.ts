@@ -24,6 +24,90 @@ const config = {
       },
       tag: "Best Seller",
       image: "/src/assets/images/badrinath_tile.png",
+      description:
+        "Experience the sacred pilgrimage of Char Dham - the four holiest shrines in Hinduism. This comprehensive tour covers Yamunotri, Gangotri, Kedarnath, and Badrinath, offering spiritual enlightenment and natural beauty.",
+      highlights: [
+        "Visit four sacred temples of Char Dham",
+        "Scenic cable car ride at Yamunotri",
+        "Gangotri's pristine alpine beauty",
+        "Kedarnath Temple at 3,600m altitude",
+        "Badrinath - Lord Vishnu's abode",
+        "Traditional hospitality and local cuisine",
+      ],
+      itinerary: [
+        {
+          day: 1,
+          title: "Arrival in Haridwar",
+          description: "Arrive at Haridwar. Check-in to hotel. Evening Ganga Aarti.",
+          meals: ["Dinner"]
+        },
+        {
+          day: 2,
+          title: "Haridwar to Yamunotri",
+          description: "Drive to Yamunotri. Visit Yamunotri Temple. Soak in hot springs.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 3,
+          title: "Yamunotri to Gangotri",
+          description: "Trek to Yamunotri source. Drive to Gangotri. Temple visit.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 4,
+          title: "Gangotri Exploration",
+          description: "Visit Bhairav Ghati and Ghatak Waterfall. Evening prayer ceremony.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 5,
+          title: "Gangotri to Kedarnath",
+          description: "Drive via Chopta. Check-in at Kedarnath. Temple darshan.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 6,
+          title: "Kedarnath Yatra",
+          description: "Trek to Kedarnath Temple. Explore Kedarnath Samadhi.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 7,
+          title: "Kedarnath to Badrinath",
+          description: "Descend from Kedarnath. Drive to Badrinath. Temple visit.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 8,
+          title: "Badrinath Exploration",
+          description: "Visit Mana Village, Vyas Cave, Saraswati River source.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 9,
+          title: "Badrinath at Leisure",
+          description: "Free day for additional temple visits and meditation.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 10,
+          title: "Badrinath to Haridwar",
+          description: "Scenic drive back to Haridwar via Devprayag.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 11,
+          title: "Haridwar Departure",
+          description: "Final Ganga Aarti and shopping. Transfer to station/airport.",
+          meals: ["Breakfast"]
+        },
+        {
+          day: 12,
+          title: "Arrival",
+          description: "Arrive at your destination.",
+          meals: []
+        }
+      ]
     },
     {
       id: 2,
@@ -43,6 +127,54 @@ const config = {
       },
       tag: "Trending",
       image: "/src/assets/images/kedarnath_tile.png",
+      description:
+        "A perfect blend of spiritual pilgrimage and adventure, exploring Kedarnath's holy temple, the picturesque Tungnath, and the beautiful hill station of Chopta.",
+      highlights: [
+        "Kedarnath Temple trek with stunning views",
+        "Tungnath - highest Shiva temple in the world",
+        "Chopta's lush meadows and forests",
+        "Deoria Taal nature walk",
+        "Chandrashila peak for panoramic views",
+        "Authentic local experiences",
+      ],
+      itinerary: [
+        {
+          day: 1,
+          title: "Delhi to Haridwar",
+          description: "Travel from Delhi to Haridwar. Hotel check-in and rest.",
+          meals: ["Lunch", "Dinner"]
+        },
+        {
+          day: 2,
+          title: "Haridwar to Kedarnath Base",
+          description: "Drive to Sonprayag. Trek to Kedarnath Temple.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 3,
+          title: "Kedarnath Exploration",
+          description: "Explore Kedarnath Temple complex. Rest day.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 4,
+          title: "Kedarnath to Chopta",
+          description: "Trek down from Kedarnath. Drive to scenic Chopta.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 5,
+          title: "Chopta & Tungnath Trek",
+          description: "Trek to Tungnath Temple. Visit Chandrashila peak.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 6,
+          title: "Departure",
+          description: "Return to Delhi with unforgettable memories.",
+          meals: ["Breakfast"]
+        }
+      ]
     },
     {
       id: 3,
@@ -62,6 +194,48 @@ const config = {
       },
       tag: "Adventure",
       image: "/src/assets/images/gangotri_tile.png",
+      description:
+        "An adventure-packed journey through Chopta's green meadows, featuring treks to Tungnath Temple, Chandrashila Peak, and the serene Deoria Taal lake.",
+      highlights: [
+        "Chopta - India's Mini Switzerland",
+        "Tungnath Temple trek with rhododendrons",
+        "Chandrashila Peak for sunrise views",
+        "Deoria Taal alpine lake",
+        "Rich biodiversity and wildlife",
+        "Camping under starry skies",
+      ],
+      itinerary: [
+        {
+          day: 1,
+          title: "Arrival in Chopta",
+          description: "Arrive in Chopta. Settle into accommodation. Evening nature walk.",
+          meals: ["Lunch", "Dinner"]
+        },
+        {
+          day: 2,
+          title: "Tungnath Trek",
+          description: "Trek to Tungnath Temple (3,680m). Return to base.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 3,
+          title: "Chandrashila & Deoria Taal",
+          description: "Trek to Chandrashila Peak. Visit Deoria Taal lake.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 4,
+          title: "Adventure Day",
+          description: "Paragliding or nature photography. Evening bonfire.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 5,
+          title: "Departure",
+          description: "Return journey with cherished memories.",
+          meals: ["Breakfast"]
+        }
+      ]
     },
     {
       id: 4,
@@ -81,6 +255,48 @@ const config = {
       },
       tag: "Budget Friendly",
       image: "/src/assets/images/badrinath_tile.png",
+      description:
+        "An affordable yet enriching pilgrimage to Lord Shiva's sacred abode at Kedarnath, combining train travel with scenic mountain views.",
+      highlights: [
+        "Kedarnath Temple at 3,600m altitude",
+        "Dhari Devi Temple on the way",
+        "Scenic train journey from Delhi",
+        "Local hospitality and cuisine",
+        "Spiritual experience at lower cost",
+        "Professional guide assistance",
+      ],
+      itinerary: [
+        {
+          day: 1,
+          title: "Delhi to Haridwar by Train",
+          description: "Travel by train from Delhi. Arrive in Haridwar. Hotel check-in.",
+          meals: ["Lunch", "Dinner"]
+        },
+        {
+          day: 2,
+          title: "Haridwar to Kedarnath Base",
+          description: "Drive to Sonprayag. Start trek to Kedarnath.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 3,
+          title: "Kedarnath Temple Darshan",
+          description: "Visit Kedarnath Temple. Explore temple complex and surroundings.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 4,
+          title: "Return Journey Begins",
+          description: "Trek down from Kedarnath. Rest in base camp.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 5,
+          title: "Train Back to Delhi",
+          description: "Travel back to Haridwar and return to Delhi by train.",
+          meals: ["Breakfast"]
+        }
+      ]
     },
   ],
 };

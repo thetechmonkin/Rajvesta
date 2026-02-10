@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import BookingModal from '../ui/BookingModal';
 
 interface PackageCardProps {
@@ -39,6 +40,7 @@ const PackageCard = ({
   route,
 }: PackageCardProps) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const navigate = useNavigate();
   return (
     <>
       <div className="package-card">
@@ -94,7 +96,7 @@ const PackageCard = ({
 
           {/* Buttons */}
           <div className="package-buttons">
-            <button className="btn-know-more">Know More</button>
+            <button className="btn-know-more" onClick={() => navigate(`/package/${id}`)}>Know More</button>
             <button className="btn-book-now" onClick={() => setIsModalOpen(true)}>
               Book Now
             </button>
