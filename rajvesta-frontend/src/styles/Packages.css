@@ -47,7 +47,6 @@
   max-width: 380px;
   flex: 0 1 calc(33.333% - 1.67rem);
   background: white;
-  border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
@@ -85,6 +84,7 @@
   height: 240px;
   overflow: hidden;
   background: #f0f0f0;
+  cursor: pointer;
 }
 
 .package-image img {

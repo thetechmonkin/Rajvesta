@@ -48,7 +48,7 @@ const PackageCard = ({
         <div className="package-tag">{tag}</div>
 
         {/* Image */}
-        <div className="package-image">
+        <div className="package-image" onClick={() => navigate(`/package/${id}`)}>
           <img src={image} alt={title} />
         </div>
 

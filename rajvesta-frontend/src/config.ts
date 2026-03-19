@@ -23,7 +23,7 @@ const config = {
         currency: "₹",
       },
       tag: "Best Seller",
-      image: "/src/assets/images/badrinath_tile.png",
+      image: "/assets/images/badrinath_tile.png",
       description:
         "Experience the sacred pilgrimage of Char Dham - the four holiest shrines in Hinduism. This comprehensive tour covers Yamunotri, Gangotri, Kedarnath, and Badrinath, offering spiritual enlightenment and natural beauty.",
       highlights: [
@@ -126,7 +126,7 @@ const config = {
         currency: "₹",
       },
       tag: "Trending",
-      image: "/src/assets/images/kedarnath_tile.png",
+      image: "/assets/images/kedarnath_tile.png",
       description:
         "A perfect blend of spiritual pilgrimage and adventure, exploring Kedarnath's holy temple, the picturesque Tungnath, and the beautiful hill station of Chopta.",
       highlights: [
@@ -193,7 +193,7 @@ const config = {
         currency: "₹",
       },
       tag: "Adventure",
-      image: "/src/assets/images/gangotri_tile.png",
+      image: "/assets/images/gangotri_tile.png",
       description:
         "An adventure-packed journey through Chopta's green meadows, featuring treks to Tungnath Temple, Chandrashila Peak, and the serene Deoria Taal lake.",
       highlights: [
@@ -254,7 +254,7 @@ const config = {
         currency: "₹",
       },
       tag: "Budget Friendly",
-      image: "/src/assets/images/badrinath_tile.png",
+      image: "/assets/images/badrinath_tile.png",
       description:
         "An affordable yet enriching pilgrimage to Lord Shiva's sacred abode at Kedarnath, combining train travel with scenic mountain views.",
       highlights: [
