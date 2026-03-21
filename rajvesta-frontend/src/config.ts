@@ -299,6 +299,84 @@ const config = {
       ]
     },
   ],
+
+  START_YOUR_JOURNEY: {
+    SECTION_TITLE: "Start Your Journey",
+    TABS: [
+      {
+        id: "by-traveller",
+        label: "By Traveller",
+        key: "byTraveller",
+      },
+      {
+        id: "best-sellers",
+        label: "Best Sellers",
+        key: "bestSellers",
+      },
+    ],
+    CARDS: {
+      byTraveller: [
+        {
+          id: "family",
+          title: "Family",
+          slug: "family-packages",
+          image: "https://picsum.photos/600/400?random=1",
+          description: "Perfect vacations for families with kids and elders",
+        },
+        {
+          id: "couple",
+          title: "Couple",
+          slug: "couple-packages",
+          image: "https://picsum.photos/600/400?random=2",
+          description: "Romantic getaways for lovebirds and honeymooners",
+        },
+        {
+          id: "group",
+          title: "Group",
+          slug: "group-packages",
+          image: "https://picsum.photos/600/400?random=3",
+          description: "Amazing adventures for friends and group travelers",
+        },
+        {
+          id: "mice",
+          title: "MICE",
+          slug: "mice-packages",
+          image: "https://picsum.photos/600/400?random=4",
+          description: "Corporate trips, incentives, and team-building events",
+        },
+        {
+          id: "solo",
+          title: "Solo",
+          slug: "solo-packages",
+          image: "https://picsum.photos/600/400?random=5",
+          description: "Self-discovery journeys for independent travelers",
+        },
+      ],
+      bestSellers: [
+        {
+          id: "laddakh",
+          title: "Laddakh",
+          slug: "laddakh-packages",
+          image: "https://picsum.photos/600/400?random=6",
+          description: "High altitude adventure in the land of pristine beauty",
+        },
+        {
+          id: "char-dham",
+          title: "Char Dham",
+          slug: "char-dham-packages",
+          image: "https://picsum.photos/600/400?random=7",
+          description: "Sacred pilgrimage to India's holiest temples",
+        },
+        {
+          id: "kedarnath",
+          title: "Kedarnath",
+          slug: "kedarnath-packages",
+          image: "https://picsum.photos/600/400?random=8",
+          description: "Spiritual journey to the abode of Lord Shiva",
+        },
+      ],
+    },
+  },
 };
 
 export default config;

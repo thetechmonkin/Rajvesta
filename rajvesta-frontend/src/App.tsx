@@ -3,6 +3,7 @@ import Header from "./components/layouts/Header";
 import Footer from "./components/layouts/Footer";
 import Home from "./pages/Home";
 import PackageDetail from "./pages/PackageDetail";
+import PackagesListPage from "./pages/PackagesListPage";
 
 function App() {
   return (
@@ -11,6 +12,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/package/:id" element={<PackageDetail />} />
+        <Route path="/packages/:category" element={<PackagesListPage />} />
       </Routes>
       <Footer />
     </Router>

@@ -56,50 +56,10 @@ const PackageCard = ({
         <div className="package-content">
           <h3 className="package-title">{title}</h3>
 
-          {/* Duration */}
-          <div className="package-duration">
-            <span className="duration-icon">📅</span>
-            <span>{duration.text}</span>
-          </div>
-
-          {/* Route */}
-          <div className="package-route">
-            <span className="route-label">Route:</span>
-            <p>{route.join(" → ")}</p>
-          </div>
-
-          {/* Inclusions - Horizontal Layout with Icons */}
-          <div className="package-inclusions">
-            {inclusions.map((inclusion, index) => (
-              <span key={index} className="inclusion-item" data-icon={getInclusionIcon(inclusion)}>
-                {inclusion}
-              </span>
-            ))}
-          </div>
-
-          {/* Price */}
-          <div className="package-price">
-            <div className="price-info">
-              <span className="original-price">
-                {price.currency}
-                {price.original.toLocaleString()}
-              </span>
-              <span className="discounted-price">
-                {price.currency}
-                {price.discounted.toLocaleString()}
-              </span>
-            </div>
-            <span className="discount-percent">
-              Save {Math.round(((price.original - price.discounted) / price.original) * 100)}%
-            </span>
-          </div>
-
           {/* Buttons */}
           <div className="package-buttons">
             <button className="btn-know-more" onClick={() => navigate(`/package/${id}`)}>Know More</button>
-            <button className="btn-book-now" onClick={() => setIsModalOpen(true)}>
-              Book Now
-            </button>
+            <button className="btn-book-now" onClick={() => setIsModalOpen(true)}>Book Now</button>
           </div>
         </div>
       </div>

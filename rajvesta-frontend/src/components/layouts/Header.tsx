@@ -1,7 +1,9 @@
 import { useState, useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import '../../styles/Header.css';
 
 const Header = () => {
+  const location = useLocation();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
@@ -18,12 +20,16 @@ const Header = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  // Determine if navbar should be visible
+  const isHomePage = location.pathname === '/';
+  const shouldBeVisible = !isHomePage || isScrolled;
+
   const toggleMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
 
   return (
-    <header className={`header ${isScrolled ? 'scrolled' : 'transparent'}`}>
+    <header className={`header ${shouldBeVisible ? 'scrolled' : 'transparent'}`}>
       <div className="container">
         {/* Logo */}
         <a href="/" className="logo">RAJVESTA</a>

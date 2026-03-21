@@ -73,11 +73,23 @@
   transition: color 0.3s ease;
 }
 
+.navLink:visited {
+  color: inherit;
+}
+
 .header.transparent .navLink {
   /* color: #fff; */
 }
 
+.header.transparent .navLink:visited {
+  color: inherit;
+}
+
 .header.scrolled .navLink {
+  color: #666;
+}
+
+.header.scrolled .navLink:visited {
   color: #666;
 }
 
@@ -141,6 +153,10 @@
   color: #333;
   text-align: center;
   border-bottom: 1px solid #f0f0f0;
+}
+
+.mobileNavLink:visited {
+  color: #333;
 }
 
 .mobileEnquireBtn {

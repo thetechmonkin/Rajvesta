@@ -3,7 +3,9 @@ import bannerImg from '../../assets/images/banner.png'
 import '../../styles/MainLayout.css';
 import PackageCard from '../common/PackageCard';
 import BookingModal from '../ui/BookingModal';
+import StartYourJourney from '../sections/StartYourJourney';
 import '../../styles/Packages.css';
+import '../../styles/StartYourJourney.css';
 
 
 const MainLayout = () => {
@@ -29,6 +31,9 @@ const MainLayout = () => {
         </div>
       </section>
 
+      {/* Start your Journey Section */}
+      <StartYourJourney />
+
       {/* Packages Section */}
       <section className="packages-section">
         <div className="packages-container">
@@ -42,7 +47,7 @@ const MainLayout = () => {
 
           {/* Packages Grid */}
           <div className="packages-grid">
-            {packages.map((packageItem) => (
+            {packages.map((packageItem: any) => (
               <PackageCard key={packageItem.id} {...packageItem} />
             ))}
           </div>
