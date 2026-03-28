@@ -255,3 +255,286 @@
     font-size: 1rem;
   }
 }
+
+/* --- Why Rajvesta Section --- */
+.why-rajvesta-section {
+  padding: 80px 20px;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.why-rajvesta-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.why-rajvesta-header {
+  text-align: center;
+  margin-bottom: 70px;
+}
+
+.why-rajvesta-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  font-style: normal;
+}
+
+.why-rajvesta-divider {
+  width: 60px;
+  height: 2px;
+  background: #d4a373;
+  margin: 0 auto;
+}
+
+.why-rajvesta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 50px;
+  margin-bottom: 60px;
+  align-items: start;
+}
+
+.why-rajvesta-card {
+  text-align: center;
+  padding: 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  transition: transform 0.3s ease;
+}
+
+.why-rajvesta-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-rajvesta-icon {
+  font-size: 3.5rem;
+  color: #d4a373;
+  margin-bottom: 1.5rem;
+  font-weight: bold;
+  line-height: 1;
+  display: block;
+  background: none;
+  border-radius: 0;
+  width: auto;
+  height: auto;
+}
+
+.why-rajvesta-card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 0.8rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.why-rajvesta-card-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.why-rajvesta-trustpilot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 30px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.trustpilot-label {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #1a1a1a;
+  text-decoration: underline;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.trustpilot-stars {
+  font-size: 1rem;
+  color: #d4a373;
+  letter-spacing: 2px;
+}
+
+.trustpilot-rating {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.trustpilot-text {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: #1a1a1a;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 768px) {
+  .why-rajvesta-section {
+    padding: 50px 20px;
+  }
+
+  .why-rajvesta-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .why-rajvesta-grid {
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .why-rajvesta-icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .why-rajvesta-card-title {
+    font-size: 0.9rem;
+  }
+
+  .why-rajvesta-card-description {
+    font-size: 0.75rem;
+  }
+}
+
+/* --- CTA Section --- */
+.cta-section {
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #C07946 0%, #B86D38 100%);
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+}
+
+.cta-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 35px,
+      rgba(0, 0, 0, 0.04) 35px,
+      rgba(0, 0, 0, 0.04) 70px
+    );
+  pointer-events: none;
+}
+
+.cta-section::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.cta-container {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.2;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cta-subtitle {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.95);
+  margin-bottom: 2rem;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+}
+
+.cta-description {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin-bottom: 3rem;
+  font-weight: 400;
+  letter-spacing: 0px;
+  display: none;
+}
+
+.cta-button {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 14px 40px;
+  font-size: 0.95rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  letter-spacing: 2px;
+  border-radius: 4px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+}
+
+.cta-button:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+.cta-button:active {
+  transform: translateY(0px);
+}
+
+@media (max-width: 768px) {
+  .cta-section {
+    padding: 60px 20px;
+  }
+
+  .cta-title {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .cta-subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .cta-button {
+    padding: 12px 35px;
+    font-size: 0.9rem;
+  }
+}

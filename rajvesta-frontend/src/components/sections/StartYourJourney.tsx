@@ -38,6 +38,7 @@ const StartYourJourney = () => {
 
   // State management
   const [activeTab, setActiveTab] = useState<string>(tabs[0].id);
+  const [carouselPosition, setCarouselPosition] = useState<number>(0);
 
   // Memoized active tab data to prevent unnecessary re-renders
   const activeTabData = useMemo(() => {
@@ -65,6 +66,7 @@ const StartYourJourney = () => {
    */
   const handleTabChange = (tabId: string) => {
     setActiveTab(tabId);
+    setCarouselPosition(0);
   };
 
   /**
@@ -95,6 +97,15 @@ const StartYourJourney = () => {
       e.preventDefault();
       handleTabChange(tabId);
     }
+  };
+
+  const handleCarouselNext = () => {
+    const maxPosition = Math.max(0, carouselCards.length - 4);
+    setCarouselPosition(prev => Math.min(prev + 1, maxPosition));
+  };
+
+  const handleCarouselPrev = () => {
+    setCarouselPosition(prev => Math.max(prev - 1, 0));
   };
 
   return (
@@ -146,31 +157,42 @@ const StartYourJourney = () => {
 
           {/* Carousel View - Cards beyond 4 */}
           {carouselCards.length > 0 && (
-            <div className="syj-carousel-container">
-              <div className="syj-carousel">
-                {/* First set of cards */}
-                {carouselCards.map((card: JourneyCardData) => (
-                  <div key={card.id} className="syj-carousel-item">
-                    <JourneyCard
-                      title={card.title}
-                      slug={card.slug}
-                      image={card.image}
-                      description={card.description}
-                    />
-                  </div>
-                ))}
-                {/* Duplicate for infinite scroll effect */}
-                {carouselCards.map((card: JourneyCardData) => (
-                  <div key={`${card.id}-clone`} className="syj-carousel-item">
-                    <JourneyCard
-                      title={card.title}
-                      slug={card.slug}
-                      image={card.image}
-                      description={card.description}
-                    />
-                  </div>
-                ))}
+            <div className="syj-carousel-wrapper">
+              <button
+                className="syj-carousel-arrow syj-carousel-arrow-prev"
+                onClick={handleCarouselPrev}
+                disabled={carouselPosition === 0}
+                aria-label="Previous cards"
+              >
+                &#10094;
+              </button>
+
+              <div className="syj-carousel-container">
+                <div
+                  className="syj-carousel"
+                  style={{ transform: `translateX(calc(-${carouselPosition * (100 / 4)}% - ${carouselPosition * 30}px))` }}
+                >
+                  {carouselCards.map((card: JourneyCardData) => (
+                    <div key={card.id} className="syj-carousel-item">
+                      <JourneyCard
+                        title={card.title}
+                        slug={card.slug}
+                        image={card.image}
+                        description={card.description}
+                      />
+                    </div>
+                  ))}
+                </div>
               </div>
+
+              <button
+                className="syj-carousel-arrow syj-carousel-arrow-next"
+                onClick={handleCarouselNext}
+                disabled={carouselPosition >= Math.max(0, carouselCards.length - 4)}
+                aria-label="Next cards"
+              >
+                &#10095;
+              </button>
             </div>
           )}
 

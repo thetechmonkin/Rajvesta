@@ -146,39 +146,65 @@
    CAROUSEL - Additional Items
    =========================== */
 
-.syj-carousel-container {
-  position: relative;
+.syj-carousel-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
   width: 100%;
+}
+
+.syj-carousel-container {
+  flex: 1;
   overflow: hidden;
   border-radius: 8px;
-  padding: 0 10px;
+  /* hide scrollbar on desktop */
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.syj-carousel-container::-webkit-scrollbar {
+  display: none;
 }
 
 .syj-carousel {
   display: flex;
   gap: 30px;
-  animation: scroll 40s linear infinite;
-  padding: 0;
+  transition: transform 0.4s ease-in-out;
 }
 
 .syj-carousel-item {
-  flex: 0 0 calc(25% - 8px);
-  min-width: calc(25% - 8px);
+  flex: 0 0 calc(25% - 23px);
+  min-width: calc(25% - 23px);
 }
 
-/* Smooth continuous scrolling animation */
-@keyframes scroll {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    transform: translateX(calc(-50% - 15px));
-  }
+/* Arrow Buttons */
+.syj-carousel-arrow {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid #d4a373;
+  background-color: #ffffff;
+  color: #d4a373;
+  font-size: 1.4rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  padding: 0;
 }
 
-/* Pause animation on hover */
-.syj-carousel-container:hover .syj-carousel {
-  animation-play-state: paused;
+.syj-carousel-arrow:hover:not(:disabled) {
+  background-color: #d4a373;
+  color: #ffffff;
+  box-shadow: 0 6px 20px rgba(212, 163, 115, 0.4);
+  transform: scale(1.08);
+}
+
+.syj-carousel-arrow:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
 }
 
 /* ===========================
@@ -389,6 +415,12 @@
     min-width: calc(33.333% - 20px);
   }
 
+  .syj-carousel-arrow {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
   .journey-card {
     height: 350px;
   }
@@ -441,8 +473,31 @@
   }
 
   .syj-carousel-item {
-    flex: 0 0 calc(50% - 15px);
-    min-width: calc(50% - 15px);
+    flex: 0 0 calc(50% - 8px);
+    min-width: calc(50% - 8px);
+    scroll-snap-align: start;
+  }
+
+  .syj-carousel-wrapper {
+    gap: 0;
+  }
+
+  /* Hide arrows — use native touch scroll instead */
+  .syj-carousel-arrow {
+    display: none;
+  }
+
+  .syj-carousel-container {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+  }
+
+  /* Override inline transform so touch scroll works freely */
+  .syj-carousel {
+    transform: none !important;
+    gap: 16px;
   }
 
   .journey-card {

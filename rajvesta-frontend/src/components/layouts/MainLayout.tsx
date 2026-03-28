@@ -116,6 +116,61 @@ const MainLayout = () => {
         </div>
       </section>
 
+      {/* WHY RAJVESTA */}
+      <section className="why-rajvesta-section">
+        <div className="why-rajvesta-container">
+          <div className="why-rajvesta-header">
+            <h2 className="why-rajvesta-title">Why Rajvesta?</h2>
+            <div className="why-rajvesta-divider"></div>
+          </div>
+
+          <div className="why-rajvesta-grid">
+            {window.appConfig.WHY_RAJVESTA.FEATURES.map((feature: any) => (
+              <div key={feature.id} className="why-rajvesta-card">
+                <div className="why-rajvesta-icon">{feature.icon}</div>
+                <h3 className="why-rajvesta-card-title">{feature.title}</h3>
+                <p className="why-rajvesta-card-description">
+                  {feature.description}
+                </p>
+              </div>
+            ))}
+          </div>
+
+          {/* <div className="why-rajvesta-trustpilot">
+            <span className="trustpilot-label">
+              {window.appConfig.WHY_RAJVESTA.TRUSTPILOT.label}
+            </span>
+            <span className="trustpilot-stars">
+              {'★'.repeat(window.appConfig.WHY_RAJVESTA.TRUSTPILOT.stars)} 
+            </span>
+            <span className="trustpilot-rating">
+              {window.appConfig.WHY_RAJVESTA.TRUSTPILOT.rating}
+            </span>
+            <span className="trustpilot-text">
+              {window.appConfig.WHY_RAJVESTA.TRUSTPILOT.text}
+            </span>
+          </div> */}
+        </div>
+      </section>
+
+      {/* YOU HAVE QUESTIONS WE HAVE ANSWERS */}
+      <section className="cta-section">
+        <div className="cta-container">
+          <h2 className="cta-title">
+            {window.appConfig.CTA_SECTION.TITLE}
+          </h2>
+          <p className="cta-subtitle">
+            {window.appConfig.CTA_SECTION.SUBTITLE}
+          </p>
+          <p className="cta-description">
+            {window.appConfig.CTA_SECTION.DESCRIPTION}
+          </p>
+          <button className="cta-button" onClick={() => setIsModalOpen(true)}>
+            {window.appConfig.CTA_SECTION.CTA_TEXT}
+          </button>
+        </div>
+      </section>
+
       {/* Booking Modal - for banner enquire button */}
       <BookingModal
         isOpen={isModalOpen}

@@ -377,6 +377,55 @@ const config = {
       ],
     },
   },
+
+  WHY_RAJVESTA: {
+    SECTION_TITLE: "WHY RAJVESTA?",
+    FEATURES: [
+      {
+        id: 1,
+        icon: "✓",
+        title: "AWARD-WINNING PLANNERS",
+        description: "Decades of collective experience designing transformative journeys",
+      },
+      {
+        id: 2,
+        icon: "✓",
+        title: "NO-OBLIGATION QUOTES",
+        description: "Personalized itineraries without hidden charges or commitments",
+      },
+      {
+        id: 3,
+        icon: "✓",
+        title: "NO PLANNING FEES",
+        description: "Expert guidance at no cost to you",
+      },
+      {
+        id: 4,
+        icon: "✓",
+        title: "24/7 ON THE GROUND SUPPORT",
+        description: "Round-the-clock assistance from our dedicated travel experts",
+      },
+      {
+        id: 5,
+        icon: "✓",
+        title: "EXPERT PRIVATE GUIDES",
+        description: "Exclusive access to sacred sites and off-the-beaten-path destinations",
+      },
+    ],
+    TRUSTPILOT: {
+      rating: "4.9",
+      stars: 5,
+      label: "EXCELLENT",
+      text: "on Trustpilot",
+    },
+  },
+
+  CTA_SECTION: {
+    TITLE: "Have questions? We have the answers.",
+    SUBTITLE: "Together, let’s create a journey that speaks to your soul.",
+    CTA_TEXT: "Create Your Journey",
+    DESCRIPTION: "Connect with our expert curators today and discover why thousands of discerning travelers trust Rajvesta for their most meaningful adventures.",
+  },
 };
 
 export default config;
