@@ -1,5 +1,5 @@
 /* Import Google Fonts to match the screenshot */
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500&family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap');
 
 .banner-section {
   position: relative;
@@ -47,12 +47,15 @@
 }
 
 .banner-title {
-  font-family: 'Playfair Display', serif;
-  font-size: 4rem;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 5rem;
   font-weight: 600;
+  font-style: italic;
   margin: 0 0 1.5rem 0;
-  color: #2c2c2c;
+  color: #B8860B;
   line-height: 1.2;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
 .banner-description {
@@ -151,7 +154,7 @@
 
 .intro-title {
   font-family: 'Playfair Display', serif;
-  font-size: 3rem;
+  font-size: 2rem;
   font-weight: 600;
   color: #2c2c2c;
   margin-bottom: 1.5rem;

@@ -44,7 +44,7 @@ const MainLayout = () => {
         <div className="intro-container">
           <div className="intro-decorator-top"></div>
 
-          <h2 className="intro-title">Every Journey Begins With A Feeling</h2>
+          <h2 className="intro-title">EVERY JOURNEY BEGINS WITH A FEELING</h2>
 
           <div className="intro-divider"></div>
 
