@@ -1,12 +1,11 @@
-import { useState } from 'react';
-import bannerImg from '../../assets/images/banner.png'
-import '../../styles/MainLayout.css';
-import PackageCard from '../common/PackageCard';
-import BookingModal from '../ui/BookingModal';
-import StartYourJourney from '../sections/StartYourJourney';
-import '../../styles/Packages.css';
-import '../../styles/StartYourJourney.css';
-
+import { useState } from "react";
+import bannerImg from "../../assets/images/banner.png";
+import "../../styles/MainLayout.css";
+import PackageCard from "../common/PackageCard";
+import BookingModal from "../ui/BookingModal";
+import StartYourJourney from "../sections/StartYourJourney";
+import "../../styles/Packages.css";
+import "../../styles/StartYourJourney.css";
 
 const MainLayout = () => {
   const packages = window.appConfig.CHAR_DHAM_PACKAGES;
@@ -17,17 +16,78 @@ const MainLayout = () => {
       <section className="banner-section">
         {/* Background Image Wrapper */}
         <div className="banner-image-wrapper">
-            <img src={bannerImg} alt="landing banner image" className="banner-image" />
+          <img
+            src={bannerImg}
+            alt="landing banner image"
+            className="banner-image"
+          />
         </div>
 
         {/* Text Content Overlay */}
         <div className="banner-content">
-            {/* <span className="banner-subtitle">Luxury</span> */}
-            <h1 className="banner-title">{window.appConfig.HOME_PAGE.PUNCH_LINE}</h1>
-            <p className="banner-description">
-              {window.appConfig.HOME_PAGE.SLOGAN_LINE1} <br /> {window.appConfig.HOME_PAGE.SLOGAN_LINE2}
+          {/* <span className="banner-subtitle">Luxury</span> */}
+          <h1 className="banner-title">
+            {window.appConfig.HOME_PAGE.PUNCH_LINE}
+          </h1>
+          <p className="banner-description">
+            {window.appConfig.HOME_PAGE.SLOGAN_LINE1} <br />{" "}
+            {window.appConfig.HOME_PAGE.SLOGAN_LINE2}
+          </p>
+          <button className="banner-btn" onClick={() => setIsModalOpen(true)}>
+            Enquire Now
+          </button>
+        </div>
+      </section>
+
+      {/* Brief Intro */}
+      <section className="intro-section">
+        <div className="intro-container">
+          <div className="intro-decorator-top"></div>
+
+          <h2 className="intro-title">Every Journey Begins With A Feeling</h2>
+
+          <div className="intro-divider"></div>
+
+          <div className="intro-content">
+            <div className="intro-text-block">
+              <p className="intro-text">
+                The world spans across sacred peaks, spiritual valleys, and
+                transformative landscapes. Yet too often, travel feels
+                generic—templated tours and off-the-shelf itineraries that don't
+                reflect who you are or how you wish to experience the world.
+              </p>
+            </div>
+
+            <div className="intro-divider-small"></div>
+
+            <div className="intro-highlight-box">
+              <p className="intro-text intro-highlight-text">
+                That's where Rajvesta differs. We are a curated luxury travel
+                collective specializing in deeply personalized journeys—not
+                templates, not mass-market packages.
+              </p>
+            </div>
+
+            <div className="intro-divider-small"></div>
+
+            <div className="intro-text-block">
+              <p className="intro-text">
+                Whether you're seeking spiritual awakening in the Himalayas, a
+                multi-generational pilgrimage, or a solitary journey of
+                self-discovery, we craft every detail around you. For years,
+                we've been trusted to design transformative journeys across
+                India's most sacred and breathtaking destinations.
+              </p>
+            </div>
+
+            <div className="intro-divider-small"></div>
+
+            <p className="intro-text intro-text-highlight">
+              Let's begin. Let's create something meaningful.
             </p>
-            <button className="banner-btn" onClick={() => setIsModalOpen(true)}>Enquire Now</button>
+          </div>
+
+          <div className="intro-decorator-bottom"></div>
         </div>
       </section>
 
@@ -39,9 +99,10 @@ const MainLayout = () => {
         <div className="packages-container">
           {/* Section Header */}
           <div className="packages-header">
-            <h2 className="packages-title">Explore Our Packages</h2>
+            <h2 className="packages-title">Curated Spiritual Experiences</h2>
             <p className="packages-subtitle">
-              Choose from our curated collection of spiritual journeys and adventure packages
+              Choose from our curated collection of spiritual journeys and
+              packages
             </p>
           </div>
 
@@ -61,7 +122,7 @@ const MainLayout = () => {
         packageId={null}
       />
     </div>
-  )
-}
+  );
+};
 
-export default MainLayout
+export default MainLayout;

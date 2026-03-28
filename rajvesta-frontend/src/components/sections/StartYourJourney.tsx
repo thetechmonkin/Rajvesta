@@ -17,6 +17,23 @@ interface JourneyCardData {
   description: string;
 }
 
+interface StartYourJourneyConfig {
+  SECTION_TITLE: string;
+  TABS: Tab[];
+  CARDS: {
+    byTraveller: JourneyCardData[];
+    bestSellers: JourneyCardData[];
+  };
+}
+
+declare global {
+  interface Window {
+    appConfig: {
+      START_YOUR_JOURNEY: StartYourJourneyConfig;
+    };
+  }
+}
+
 /**
  * StartYourJourney Component
  * 
@@ -32,7 +49,7 @@ const StartYourJourney = () => {
   const navigate = useNavigate();
   
   // Load configuration from global config
-  const config = (window as any).appConfig.START_YOUR_JOURNEY;
+  const config = window.appConfig.START_YOUR_JOURNEY;
   const tabs: Tab[] = config.TABS as Tab[];
   const cardData = config.CARDS;
 

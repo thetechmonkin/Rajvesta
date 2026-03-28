@@ -1,36 +1,61 @@
 /* Packages Section */
 .packages-section {
-  padding: 3rem;
-  background: linear-gradient(135deg, #fafafa 0%, #ffffff 100%);
+  padding:48px 3rem;
+  background: linear-gradient(135deg, #f9f8f6 0%, #faf9f7 100%);
+  position: relative;
+  overflow: hidden;
 }
 
 .packages-container {
   max-width: 1400px;
   margin: 0 auto;
   width: 100%;
+  position: relative;
+  z-index: 1;
 }
 
 /* Section Header */
 .packages-header {
   text-align: center;
-  margin-bottom: 2.5rem;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.packages-header::before {
+  content: '✦ ✦ ✦';
+  display: block;
+  font-size: 1.5rem;
+  color: #d4a373;
+  letter-spacing: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.packages-header::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #d4a373, transparent);
+  margin: 1.5rem auto 0;
 }
 
 .packages-title {
-  font-size: 2.2rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  color: #2d2d2d;
-  margin-bottom: 0.8rem;
+  color: #2c2c2c;
+  margin: 1rem 0 0.8rem;
   letter-spacing: 0.5px;
   font-family: 'Playfair Display', serif;
+  text-transform: uppercase;
 }
 
 .packages-subtitle {
-  font-size: 0.95rem;
+  font-size: 1.05rem;
   color: #666;
   max-width: 600px;
   margin: 0 auto;
-  line-height: 1.5;
+  line-height: 1.8;
+  font-weight: 400;
 }
 
 /* Packages Grid - Responsive */
@@ -55,11 +80,13 @@
   flex-direction: column;
   position: relative;
   height: 100%;
+  border-top: 3px solid #d4a373;
 }
 
 .package-card:hover {
   box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
   transform: translateY(-5px);
+  border-top-color: #c59260;
 }
 
 /* Tag Badge */
@@ -67,7 +94,7 @@
   position: absolute;
   top: 8px;
   right: 8px;
-  background-color: #c9a876;
+  background-color: #d4a373;
   color: white;
   padding: 0.3rem 0.6rem;
   border-radius: 12px;
@@ -76,7 +103,7 @@
   letter-spacing: 0.3px;
   text-transform: uppercase;
   z-index: 10;
-  box-shadow: 0 2px 8px rgba(201, 168, 118, 0.3);
+  box-shadow: 0 2px 8px rgba(212, 163, 115, 0.3);
 }
 
 /* Image */
@@ -211,7 +238,7 @@
 .discounted-price {
   font-size: 1.4rem;
   font-weight: 700;
-  color: #c9a876;
+  color: #d4a373;
 }
 
 .discount-percent {
@@ -248,24 +275,24 @@
 
 .btn-know-more {
   background-color: transparent;
-  color: #c9a876;
-  border: 2px solid #c9a876;
+  color: #d4a373;
+  border: 2px solid #d4a373;
 }
 
 .btn-know-more:hover {
-  background-color: #c9a876;
+  background-color: #d4a373;
   color: white;
 }
 
 .btn-book-now {
-  background-color: #c9a876;
+  background-color: #d4a373;
   color: white;
-  box-shadow: 0 4px 12px rgba(201, 168, 118, 0.25);
+  box-shadow: 0 4px 12px rgba(212, 163, 115, 0.25);
 }
 
 .btn-book-now:hover {
-  background-color: #b39263;
-  box-shadow: 0 6px 16px rgba(201, 168, 118, 0.35);
+  background-color: #c59260;
+  box-shadow: 0 6px 16px rgba(212, 163, 115, 0.35);
   transform: translateY(-2px);
 }
 
@@ -296,7 +323,7 @@
 /* Tablet (iPad) - 2 columns */
 @media (max-width: 768px) {
   .packages-section {
-    padding: 3rem 1.5rem;
+    padding: 80px 1.5rem;
   }
 
   .packages-header {

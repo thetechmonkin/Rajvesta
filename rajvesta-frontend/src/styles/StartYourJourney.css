@@ -4,16 +4,19 @@
 
 .start-your-journey-section {
   width: 100%;
-  padding: 80px 20px;
-  background-color: #f9f9f9;
+  background: linear-gradient(135deg, #f9f8f6 0%, #faf9f7 100%);
   display: flex;
   justify-content: center;
   align-items: center;
+  position: relative;
+  overflow: hidden;
 }
 
 .start-your-journey-container {
   max-width: 1200px;
   width: 100%;
+  position: relative;
+  z-index: 1;
 }
 
 /* ===========================
@@ -23,13 +26,23 @@
 .syj-header {
   text-align: center;
   margin-bottom: 60px;
+  position: relative;
+}
+
+.syj-header::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #d4a373, transparent);
+  margin: 1.5rem auto 0;
 }
 
 .syj-title {
   font-family: 'Playfair Display', serif;
   font-size: 3rem;
   font-weight: 700;
-  color: #333;
+  color: #2c2c2c;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   margin: 0;
@@ -72,7 +85,7 @@
 
 /* Active Tab Indicator */
 .syj-tab.active {
-  color: #c41e3a;
+  color: #d4a373;
   font-weight: 600;
 }
 
@@ -83,13 +96,13 @@
   left: 0;
   right: 0;
   height: 3px;
-  background-color: #c41e3a;
+  background-color: #d4a373;
   border-radius: 2px;
 }
 
 /* Focus State for Accessibility */
 .syj-tab:focus-visible {
-  outline: 2px solid #c41e3a;
+  outline: 2px solid #d4a373;
   outline-offset: 4px;
   border-radius: 2px;
 }
@@ -103,7 +116,9 @@
   flex-direction: column;
   gap: 50px;
   margin-bottom: 50px;
+  position: relative;
 }
+
 
 /* ===========================
    CARDS GRID - First 4 Items
@@ -176,18 +191,20 @@
   border-radius: 8px;
   overflow: hidden;
   cursor: pointer;
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
   background-color: #fff;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-top: 3px solid #d4a373;
 }
 
 .journey-card:hover {
   transform: translateY(-8px);
   box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+  border-top-color: #c59260;
 }
 
 .journey-card:focus-visible {
-  outline: 2px solid #c41e3a;
+  outline: 2px solid #d4a373;
   outline-offset: -2px;
 }
 
@@ -315,9 +332,9 @@
 }
 
 .syj-view-more-btn {
-  background-color: #000;
+  background-color: #d4a373;
   color: white;
-  border: 2px solid #000;
+  border: 2px solid #d4a373;
   padding: 14px 50px;
   font-family: 'Montserrat', sans-serif;
   font-size: 0.95rem;
@@ -327,30 +344,30 @@
   cursor: pointer;
   border-radius: 4px;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 10px rgba(212, 163, 115, 0.15);
 }
 
 .syj-view-more-btn:hover {
-  background-color: #c41e3a;
-  border-color: #c41e3a;
-  box-shadow: 0 6px 20px rgba(196, 30, 58, 0.3);
+  background-color: #c59260;
+  border-color: #c59260;
+  box-shadow: 0 6px 20px rgba(212, 163, 115, 0.3);
   transform: translateY(-2px);
 }
 
 .syj-view-more-btn:active {
   transform: translateY(0);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 8px rgba(212, 163, 115, 0.15);
 }
 
 .syj-view-more-btn:focus-visible {
-  outline: 2px solid #c41e3a;
+  outline: 2px solid #d4a373;
   outline-offset: 2px;
 }
 
 /* Tablet (768px - 1024px) */
 @media (max-width: 1024px) {
   .start-your-journey-section {
-    padding: 60px 15px;
+    padding: 80px 15px;
   }
 
   .syj-title {
@@ -388,7 +405,7 @@
 /* Mobile (max 767px) */
 @media (max-width: 767px) {
   .start-your-journey-section {
-    padding: 50px 15px;
+    padding: 70px 15px;
   }
 
   .syj-header {
