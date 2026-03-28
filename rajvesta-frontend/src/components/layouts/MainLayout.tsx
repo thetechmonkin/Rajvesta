@@ -1,5 +1,6 @@
 import { useState } from "react";
 import bannerImg from "../../assets/images/banner.png";
+import kerlaImg from "../../assets/images/kerla-culture.jpeg";
 import "../../styles/MainLayout.css";
 import PackageCard from "../common/PackageCard";
 import BookingModal from "../ui/BookingModal";
@@ -116,6 +117,46 @@ const MainLayout = () => {
         </div>
       </section>
 
+      <div className="stars-section-divider"></div>
+
+      {/* WHY WE DO WHAT WE DO */}
+      <section className="why-we-do-section">
+        <div className="why-we-do-container">
+          <div className="why-we-do-text">
+            <h2 className="why-we-do-title">OUR REASON FOR BEING</h2>
+            <div className="why-we-do-divider"></div>
+            <p className="why-we-do-lead">
+              Rajvesta was born from a simple belief—<br />
+              that travel, in its purest form, is an art of living.
+            </p>
+            <p className="why-we-do-body">
+              Once, journeys were not hurried obligations, but meaningful passages—crafted with intention, rich with culture, and deeply personal in their experience. Today, that essence has been replaced by noise, repetition, and fleeting moments designed for display rather than memory.
+            </p>
+            <p className="why-we-do-accent">We exist to restore what has been lost.</p>
+            <p className="why-we-do-body">
+              At Rajvesta, we do not follow predefined routes or conventional structures. Each journey is thoughtfully curated, shaped around the desires, emotions, and individuality of those who travel with us. From intimate escapes to cultural immersions, every experience is designed to feel effortless, personal, and enduring.
+            </p>
+            <p className="why-we-do-body">
+              Our idea of luxury is not defined by excess, but by refinement, authenticity, and quiet excellence. It is found in spaces that feel like home, in moments that unfold naturally, and in experiences that leave a lasting imprint on the soul.
+            </p>
+            <p className="why-we-do-body">
+              Rajvesta is not merely a service.<br />
+              It is a legacy in the making—where travel returns to its rightful place as one of life's most meaningful pursuits.
+            </p>
+            <p className="why-we-do-body">
+              In the years ahead, as the world moves away from superficial travel, we stand committed to defining a new standard—where journeys are not escapes, but transformations.
+            </p>
+            <p className="why-we-do-closing">
+              Because in the end, travel is not about where you go.<br />
+              <span>It is about who you become along the way.</span>
+            </p>
+          </div>
+          <div className="why-we-do-image-wrap">
+            <img src={kerlaImg} alt="Kerala culture" className="why-we-do-image" />
+          </div>
+        </div>
+      </section>
+
       {/* WHY RAJVESTA */}
       <section className="why-rajvesta-section">
         <div className="why-rajvesta-container">
@@ -136,7 +177,7 @@ const MainLayout = () => {
             ))}
           </div>
 
-          {/* <div className="why-rajvesta-trustpilot">
+          {/* <div className="why-rajvesta-trust pilot">
             <span className="trustpilot-label">
               {window.appConfig.WHY_RAJVESTA.TRUSTPILOT.label}
             </span>
