@@ -1,67 +1,4 @@
-interface Package {
-  id: number;
-  title: string;
-  slug: string;
-  duration: {
-    days: number;
-    nights: number;
-    text: string;
-  };
-  inclusions: string[];
-  route: string[];
-  price: {
-    original: number;
-    discounted: number;
-    currency: string;
-  };
-  tag: string;
-  image: string;
-  description: string;
-  highlights: string[];
-  itinerary: {
-    day: number;
-    title: string;
-    description: string;
-    meals: string[];
-  }[];
-}
-
-interface HomePageConfig {
-  PUNCH_LINE: string;
-  SLOGAN_LINE1: string;
-  SLOGAN_LINE2: string;
-}
-
-interface Tab {
-  id: string;
-  label: string;
-  key: 'byTraveller' | 'bestSellers';
-}
-
-interface JourneyCardData {
-  id: string;
-  title: string;
-  slug: string;
-  image: string;
-  description: string;
-}
-
-interface StartYourJourneyConfig {
-  SECTION_TITLE: string;
-  TABS: Tab[];
-  CARDS: {
-    byTraveller: JourneyCardData[];
-    bestSellers: JourneyCardData[];
-  };
-}
-
-interface AppConfig {
-  HOME_PAGE: HomePageConfig;
-  CHAR_DHAM_PACKAGES: Package[];
-  START_YOUR_JOURNEY: StartYourJourneyConfig;
-}
-
-const config: AppConfig = {
+const config = {
   HOME_PAGE: {
     PUNCH_LINE: "Refined. Reserved. Remarkable.",
     SLOGAN_LINE1: "Crafting Timeless Journeys",
@@ -261,45 +198,106 @@ const config: AppConfig = {
         "An adventure-packed journey through Chopta's green meadows, featuring treks to Tungnath Temple, Chandrashila Peak, and the serene Deoria Taal lake.",
       highlights: [
         "Chopta - India's Mini Switzerland",
-        "Deoria Taal trek through pine forests",
-        "Chandrashila peak panoramic views",
-        "Tungnath Temple - world's highest",
-        "Alpine meadows and wildflowers",
-        "Perfect for adventure seekers",
+        "Tungnath Temple trek with rhododendrons",
+        "Chandrashila Peak for sunrise views",
+        "Deoria Taal alpine lake",
+        "Rich biodiversity and wildlife",
+        "Camping under starry skies",
       ],
       itinerary: [
         {
           day: 1,
           title: "Arrival in Chopta",
-          description: "Reach Chopta. Check-in to resort. Evening nature walk.",
+          description: "Arrive in Chopta. Settle into accommodation. Evening nature walk.",
           meals: ["Lunch", "Dinner"]
         },
         {
           day: 2,
-          title: "Deoria Taal Trek",
-          description: "Full day trek to beautiful Deoria Taal lake.",
+          title: "Tungnath Trek",
+          description: "Trek to Tungnath Temple (3,680m). Return to base.",
           meals: ["Breakfast", "Lunch", "Dinner"]
         },
         {
           day: 3,
-          title: "Tungnath & Chandrashila",
-          description: "Trek to Tungnath Temple and Chandrashila peak.",
+          title: "Chandrashila & Deoria Taal",
+          description: "Trek to Chandrashila Peak. Visit Deoria Taal lake.",
           meals: ["Breakfast", "Lunch", "Dinner"]
         },
         {
           day: 4,
-          title: "Leisure & Exploration",
-          description: "Explore local trails or rest at the resort.",
+          title: "Adventure Day",
+          description: "Paragliding or nature photography. Evening bonfire.",
           meals: ["Breakfast", "Lunch", "Dinner"]
         },
         {
           day: 5,
           title: "Departure",
-          description: "Return journey with lasting memories.",
+          description: "Return journey with cherished memories.",
           meals: ["Breakfast"]
         }
       ]
-    }
+    },
+    {
+      id: 4,
+      title: "Kedarnath Yatra From Delhi",
+      slug: "kedarnath-yatra-delhi",
+      duration: {
+        days: 5,
+        nights: 4,
+        text: "5 Days & 4 Nights",
+      },
+      inclusions: ["Hotel", "Sightseeing", "Train", "Meal"],
+      route: ["Devprayag", "Dhari Devi", "Kedarnath"],
+      price: {
+        original: 16500,
+        discounted: 13500,
+        currency: "₹",
+      },
+      tag: "Budget Friendly",
+      image: "/assets/images/badrinath_tile.png",
+      description:
+        "An affordable yet enriching pilgrimage to Lord Shiva's sacred abode at Kedarnath, combining train travel with scenic mountain views.",
+      highlights: [
+        "Kedarnath Temple at 3,600m altitude",
+        "Dhari Devi Temple on the way",
+        "Scenic train journey from Delhi",
+        "Local hospitality and cuisine",
+        "Spiritual experience at lower cost",
+        "Professional guide assistance",
+      ],
+      itinerary: [
+        {
+          day: 1,
+          title: "Delhi to Haridwar by Train",
+          description: "Travel by train from Delhi. Arrive in Haridwar. Hotel check-in.",
+          meals: ["Lunch", "Dinner"]
+        },
+        {
+          day: 2,
+          title: "Haridwar to Kedarnath Base",
+          description: "Drive to Sonprayag. Start trek to Kedarnath.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 3,
+          title: "Kedarnath Temple Darshan",
+          description: "Visit Kedarnath Temple. Explore temple complex and surroundings.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 4,
+          title: "Return Journey Begins",
+          description: "Trek down from Kedarnath. Rest in base camp.",
+          meals: ["Breakfast", "Lunch", "Dinner"]
+        },
+        {
+          day: 5,
+          title: "Train Back to Delhi",
+          description: "Travel back to Haridwar and return to Delhi by train.",
+          meals: ["Breakfast"]
+        }
+      ]
+    },
   ],
 
   START_YOUR_JOURNEY: {
@@ -308,84 +306,77 @@ const config: AppConfig = {
       {
         id: "by-traveller",
         label: "By Traveller",
-        key: "byTraveller"
+        key: "byTraveller",
       },
       {
         id: "best-sellers",
         label: "Best Sellers",
-        key: "bestSellers"
-      }
+        key: "bestSellers",
+      },
     ],
     CARDS: {
       byTraveller: [
         {
-          id: "1",
-          title: "Solo Adventurer",
-          slug: "solo-adventurer",
-          image: "/assets/images/solo.jpg",
-          description: "Perfect for independent travelers seeking personal transformation"
+          id: "family",
+          title: "Family",
+          slug: "family-packages",
+          image: "https://picsum.photos/600/400?random=1",
+          description: "Perfect vacations for families with kids and elders",
         },
         {
-          id: "2",
-          title: "Couple's Retreat",
-          slug: "couples-retreat",
-          image: "/assets/images/couple.jpg",
-          description: "Romantic journeys designed for two souls"
+          id: "couple",
+          title: "Couple",
+          slug: "couple-packages",
+          image: "https://picsum.photos/600/400?random=2",
+          description: "Romantic getaways for lovebirds and honeymooners",
         },
         {
-          id: "3",
-          title: "Family Pilgrimage",
-          slug: "family-pilgrimage",
-          image: "/assets/images/family.jpg",
-          description: "Multi-generational experiences that bind families together"
+          id: "group",
+          title: "Group",
+          slug: "group-packages",
+          image: "https://picsum.photos/600/400?random=3",
+          description: "Amazing adventures for friends and group travelers",
         },
         {
-          id: "4",
-          title: "Group Exploration",
-          slug: "group-exploration",
-          image: "/assets/images/group.jpg",
-          description: "Shared adventures with like-minded travelers"
-        }
+          id: "mice",
+          title: "MICE",
+          slug: "mice-packages",
+          image: "https://picsum.photos/600/400?random=4",
+          description: "Corporate trips, incentives, and team-building events",
+        },
+        {
+          id: "solo",
+          title: "Solo",
+          slug: "solo-packages",
+          image: "https://picsum.photos/600/400?random=5",
+          description: "Self-discovery journeys for independent travelers",
+        },
       ],
       bestSellers: [
         {
-          id: "5",
-          title: "Complete Char Dham",
-          slug: "complete-char-dham",
-          image: "/assets/images/char-dham.jpg",
-          description: "The ultimate pilgrimage covering all four sacred shrines"
+          id: "laddakh",
+          title: "Laddakh",
+          slug: "laddakh-packages",
+          image: "https://picsum.photos/600/400?random=6",
+          description: "High altitude adventure in the land of pristine beauty",
         },
         {
-          id: "6",
-          title: "Himalayan Serenity",
-          slug: "himalayan-serenity",
-          image: "/assets/images/himalayan.jpg",
-          description: "Finding peace in the majestic mountains"
+          id: "char-dham",
+          title: "Char Dham",
+          slug: "char-dham-packages",
+          image: "https://picsum.photos/600/400?random=7",
+          description: "Sacred pilgrimage to India's holiest temples",
         },
         {
-          id: "7",
-          title: "Spiritual Awakening",
-          slug: "spiritual-awakening",
-          image: "/assets/images/spiritual.jpg",
-          description: "Deep introspection at sacred sites"
+          id: "kedarnath",
+          title: "Kedarnath",
+          slug: "kedarnath-packages",
+          image: "https://picsum.photos/600/400?random=8",
+          description: "Spiritual journey to the abode of Lord Shiva",
         },
-        {
-          id: "8",
-          title: "Adventure & Faith",
-          slug: "adventure-faith",
-          image: "/assets/images/adventure.jpg",
-          description: "Combining thrilling treks with spiritual experiences"
-        },
-        {
-          id: "9",
-          title: "Valley of Gods",
-          slug: "valley-of-gods",
-          image: "/assets/images/valley.jpg",
-          description: "Discover divinity in breathtaking landscapes"
-        }
-      ]
-    }
-  }
+      ],
+    },
+  },
 };
 
 export default config;
