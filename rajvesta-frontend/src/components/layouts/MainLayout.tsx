@@ -8,6 +8,7 @@ import "../../styles/Packages.css";
 import "../../styles/StartYourJourney.css";
 
 const MainLayout = () => {
+  console.log(window.appConfig)
   const packages = window.appConfig.CHAR_DHAM_PACKAGES;
   const [isModalOpen, setIsModalOpen] = useState(false);
 

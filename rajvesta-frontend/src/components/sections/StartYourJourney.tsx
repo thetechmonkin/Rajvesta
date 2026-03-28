@@ -17,23 +17,6 @@ interface JourneyCardData {
   description: string;
 }
 
-interface StartYourJourneyConfig {
-  SECTION_TITLE: string;
-  TABS: Tab[];
-  CARDS: {
-    byTraveller: JourneyCardData[];
-    bestSellers: JourneyCardData[];
-  };
-}
-
-declare global {
-  interface Window {
-    appConfig: {
-      START_YOUR_JOURNEY: StartYourJourneyConfig;
-    };
-  }
-}
-
 /**
  * StartYourJourney Component
  * 
