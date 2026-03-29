@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import bannerImg from "../../assets/images/banner.png";
 import kerlaImg from "../../assets/images/kerla-culture.jpeg";
 import badrinathImg from "../../assets/images/badrinath_tile.png";
@@ -183,7 +184,7 @@ const MainLayout = () => {
               This is luxury travel with intention. Thoughtfully planned. Impeccably delivered.<br />
               <span>And designed to stay with you long after you return.</span>
             </p>
-            <button className="get-inspired-btn" onClick={() => window.open('/blogs', '_blank', 'noopener,noreferrer')}>Continue Reading</button>
+            <Link to="/blogs" target="_blank" rel="noopener noreferrer" className="get-inspired-btn">Continue Reading</Link>
           </div>
         </div>
       </section>
