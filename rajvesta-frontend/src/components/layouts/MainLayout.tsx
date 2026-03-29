@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { useNavigate } from "react-router-dom";
 import bannerImg from "../../assets/images/banner.png";
 import kerlaImg from "../../assets/images/kerla-culture.jpeg";
 import badrinathImg from "../../assets/images/badrinath_tile.png";
@@ -14,7 +13,6 @@ const MainLayout = () => {
   console.log(window.appConfig)
   const packages = window.appConfig.CHAR_DHAM_PACKAGES;
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const navigate = useNavigate();
 
   return (
     <div className="main-layout">
