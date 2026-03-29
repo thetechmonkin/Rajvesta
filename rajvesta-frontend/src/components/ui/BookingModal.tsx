@@ -46,8 +46,13 @@ const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, packageId,
       return;
     }
 
-    if (formData.phone.trim().length < 10) {
-      setError('Please enter a valid phone number');
+    if (!/^\d{10}$/.test(formData.phone.trim())) {
+      setError('Phone number must be exactly 10 digits');
+      return;
+    }
+
+    if (formData.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      setError('Please enter a valid email address');
       return;
     }
 
@@ -58,6 +63,13 @@ const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, packageId,
 
     if (!formData.expectedTravelDate) {
       setError('Expected travel date is required');
+      return;
+    }
+
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    if (new Date(formData.expectedTravelDate) < today) {
+      setError('Travel date cannot be in the past');
       return;
     }
 
@@ -155,7 +167,13 @@ const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, packageId,
                 name="phone"
                 value={formData.phone}
                 onChange={handleChange}
+                onKeyDown={(e) => {
+                  if (!/^\d$/.test(e.key) && !['Backspace','Delete','ArrowLeft','ArrowRight','Tab'].includes(e.key)) {
+                    e.preventDefault();
+                  }
+                }}
                 placeholder="Enter your phone number"
+                maxLength={10}
                 disabled={isLoading}
               />
             </div>
@@ -185,6 +203,7 @@ const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, packageId,
                 name="numberOfPersons"
                 value={formData.numberOfPersons}
                 onChange={handleChange}
+                onWheel={(e) => (e.target as HTMLInputElement).blur()}
                 placeholder="How many people?"
                 min="1"
                 disabled={isLoading}
@@ -202,6 +221,7 @@ const BookingModal: React.FC<BookingModalProps> = ({ isOpen, onClose, packageId,
                 name="expectedTravelDate"
                 value={formData.expectedTravelDate}
                 onChange={handleChange}
+                min={new Date().toISOString().split('T')[0]}
                 disabled={isLoading}
               />
             </div>

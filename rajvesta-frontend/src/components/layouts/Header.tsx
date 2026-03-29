@@ -36,7 +36,7 @@ const Header = () => {
 
         {/* Desktop Navigation */}
         <nav className="desktopNav">
-          <a href="#about" className="navLink">ABOUT</a>
+          <a href="/blogs" className="navLink">GET INSPIRED</a>
         </nav>
 
         {/* Mobile Menu Toggle */}

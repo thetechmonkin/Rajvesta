@@ -1,6 +1,8 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import bannerImg from "../../assets/images/banner.png";
 import kerlaImg from "../../assets/images/kerla-culture.jpeg";
+import badrinathImg from "../../assets/images/badrinath_tile.png";
 import "../../styles/MainLayout.css";
 import PackageCard from "../common/PackageCard";
 import BookingModal from "../ui/BookingModal";
@@ -12,6 +14,7 @@ const MainLayout = () => {
   console.log(window.appConfig)
   const packages = window.appConfig.CHAR_DHAM_PACKAGES;
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const navigate = useNavigate();
 
   return (
     <div className="main-layout">
@@ -153,6 +156,36 @@ const MainLayout = () => {
           </div>
           <div className="why-we-do-image-wrap">
             <img src={kerlaImg} alt="Kerala culture" className="why-we-do-image" />
+          </div>
+        </div>
+      </section>
+
+      {/* GET INSPIRED */}
+      <div className="stars-section-divider"></div>
+
+      <section className="get-inspired-section">
+        <div className="get-inspired-container">
+          <div className="get-inspired-image-wrap">
+            <img src={badrinathImg} alt="Badrinath — sacred Himalayan destination" className="get-inspired-image" />
+          </div>
+          <div className="why-we-do-text">
+            <p className="get-inspired-eyebrow">Our Guide to Luxury Travel</p>
+            <h2 className="why-we-do-title">The Luxury Travel Experts</h2>
+            <div className="why-we-do-divider"></div>
+            <p className="why-we-do-lead">
+              We create bespoke luxury holidays for people who want more than just beautiful places.
+            </p>
+            <p className="why-we-do-body">
+              For some, luxury is hiking in peaceful solitude through a remote corner of the Himalayas, where silence is the experience. For others, it's the freedom of exploring sacred India aboard a private caravan, moving between hidden temples at your own pace. It might mean gathering the family in a secluded estate in the Western Ghats, or beginning married life on an exclusive heritage honeymoon in Rajasthan.
+            </p>
+            <p className="why-we-do-body">
+              Every journey we create is shaped around you. Our luxury travel advisors design tailor-made holidays with care, insight, and emotional intelligence — bringing together exceptional places, seamless planning, and human expertise to create experiences that feel effortless and meaningful.
+            </p>
+            <p className="why-we-do-closing">
+              This is luxury travel with intention. Thoughtfully planned. Impeccably delivered.<br />
+              <span>And designed to stay with you long after you return.</span>
+            </p>
+            <button className="get-inspired-btn" onClick={() => window.open('/blogs', '_blank', 'noopener,noreferrer')}>Continue Reading</button>
           </div>
         </div>
       </section>
