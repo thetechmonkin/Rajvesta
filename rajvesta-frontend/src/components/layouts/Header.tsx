@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, Link } from 'react-router-dom';
 import '../../styles/Header.css';
 
 const Header = () => {
@@ -32,11 +32,11 @@ const Header = () => {
     <header className={`header ${shouldBeVisible ? 'scrolled' : 'transparent'}`}>
       <div className="container">
         {/* Logo */}
-        <a href="/" className="logo">RAJVESTA</a>
+        <Link to="/" className="logo">RAJVESTA</Link>
 
         {/* Desktop Navigation */}
         <nav className="desktopNav">
-          <a href="/blogs" className="navLink">GET INSPIRED</a>
+          <Link to="/blogs" className="navLink">GET INSPIRED</Link>
         </nav>
 
         {/* Mobile Menu Toggle */}
