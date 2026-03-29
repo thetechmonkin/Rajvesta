@@ -127,7 +127,7 @@
 
 /* --- Intro Section Styling --- */
 .intro-section {
-  padding: 48px 20px;
+  padding: 32px 20px;
   background: linear-gradient(135deg, #f9f8f6 0%, #faf9f7 100%);
   position: relative;
   overflow: hidden;
@@ -142,8 +142,8 @@
 
 .intro-decorator-top {
   text-align: center;
-  margin-bottom: 2rem;
-  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
   color: #d4a373;
   letter-spacing: 8px;
 }
@@ -154,10 +154,10 @@
 
 .intro-title {
   font-family: 'Playfair Display', serif;
-  font-size: 2rem;
+  font-size: 1.5rem;
   font-weight: 600;
   color: #2c2c2c;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.6rem;
   line-height: 1.2;
   text-align: center;
   letter-spacing: 0.5px;
@@ -167,14 +167,14 @@
   width: 60px;
   height: 2px;
   background: linear-gradient(90deg, transparent, #d4a373, transparent);
-  margin: 2.5rem auto;
+  margin: 1rem auto;
 }
 
 .intro-divider-small {
   width: 40px;
   height: 1px;
   background: #d4a373;
-  margin: 2rem auto;
+  margin: 0.8rem auto;
   opacity: 0.5;
 }
 
@@ -190,8 +190,8 @@
 .intro-highlight-box {
   background-color: rgba(212, 163, 115, 0.08);
   border-left: 3px solid #d4a373;
-  padding: 2rem;
-  margin: 1rem 0;
+  padding: 1rem 2rem;
+  margin: 0.4rem 0;
   border-radius: 4px;
 }
 
@@ -203,10 +203,10 @@
 
 .intro-text {
   font-family: 'Montserrat', sans-serif;
-  font-size: 1.05rem;
+  font-size: 0.9rem;
   color: #666;
-  line-height: 1.9;
-  margin-bottom: 1rem;
+  line-height: 1.6;
+  margin-bottom: 0.4rem;
   text-align: center;
   font-weight: 400;
 }
@@ -214,8 +214,8 @@
 .intro-text-highlight {
   font-weight: 600;
   color: #2c2c2c;
-  font-size: 1.2rem;
-  margin-top: 2.5rem;
+  font-size: 1rem;
+  margin-top: 1rem;
   letter-spacing: 0.3px;
   text-transform: uppercase;
   letter-spacing: 1px;
@@ -223,8 +223,8 @@
 
 .intro-decorator-bottom {
   text-align: center;
-  margin-top: 2rem;
-  font-size: 1.5rem;
+  margin-top: 0.8rem;
+  font-size: 1.2rem;
   color: #d4a373;
   letter-spacing: 8px;
 }
@@ -281,10 +281,10 @@
 
 .why-we-do-title {
   font-family: 'Playfair Display', serif;
-  font-size: 2.6rem;
+  font-size: 1.8rem;
   font-weight: 700;
   color: #1a1a1a;
-  margin-bottom: 1.2rem;
+  margin-bottom: 0.6rem;
   letter-spacing: 0.5px;
   line-height: 1.2;
 }
@@ -293,49 +293,49 @@
   width: 50px;
   height: 2px;
   background: #d4a373;
-  margin-bottom: 2.4rem;
+  margin-bottom: 1rem;
 }
 
 .why-we-do-lead {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 1.35rem;
+  font-size: 1.1rem;
   font-style: italic;
   color: #B8860B;
-  line-height: 1.7;
-  margin-bottom: 1.8rem;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
   font-weight: 500;
 }
 
 .why-we-do-body {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.82rem;
   color: #555;
-  line-height: 1.9;
-  margin-bottom: 1.4rem;
+  line-height: 1.6;
+  margin-bottom: 0.6rem;
   font-weight: 400;
 }
 
 .why-we-do-accent {
   font-family: 'Playfair Display', serif;
-  font-size: 1.2rem;
+  font-size: 1rem;
   font-weight: 600;
   color: #1a1a1a;
-  margin-bottom: 1.4rem;
+  margin-bottom: 0.6rem;
   letter-spacing: 0.3px;
 }
 
 .why-we-do-closing {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.95rem;
+  font-size: 0.82rem;
   color: #555;
-  line-height: 1.9;
+  line-height: 1.6;
   margin-bottom: 0;
   font-weight: 400;
 }
 
 .why-we-do-closing span {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 1.15rem;
+  font-size: 0.95rem;
   font-style: italic;
   color: #B8860B;
   font-weight: 500;
@@ -363,9 +363,9 @@
 .why-we-do-image {
   width: 100%;
   height: 100%;
-  min-height: 500px;
+  min-height: 300px;
   object-fit: cover;
-  object-position: center;
+  object-position: center 30%;
   display: block;
   position: relative;
   z-index: 1;
@@ -434,7 +434,7 @@
 
 /* --- Get Inspired Section --- */
 .get-inspired-section {
-  padding: 48px 60px 100px 60px; 
+  padding: 48px 60px;
   background: #faf9f7;
   position: relative;
   overflow: hidden;
@@ -470,7 +470,7 @@
 .get-inspired-image {
   width: 100%;
   height: 100%;
-  min-height: 500px;
+  min-height: 380px;
   object-fit: cover;
   object-position: center;
   display: block;
@@ -491,13 +491,13 @@
 
 .get-inspired-btn {
   display: inline-block;
-  margin-top: 2rem;
-  padding: 13px 36px;
+  margin-top: 1rem;
+  padding: 10px 28px;
   background-color: transparent;
   border: 1.5px solid #1a1a1a;
   color: #1a1a1a;
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   font-weight: 600;
   letter-spacing: 2px;
   text-transform: uppercase;
@@ -556,8 +556,8 @@
 /* --- Stars Section Divider --- */
 .stars-section-divider {
   text-align: center;
-  padding: 24px 0;
-  font-size: 1.6rem;
+  padding: 10px 0;
+  font-size: 1.2rem;
   color: #d4a373;
   letter-spacing: 10px;
   background: #faf9f7;
@@ -569,7 +569,7 @@
 
 /* --- Why Rajvesta Section --- */
 .why-rajvesta-section {
-  padding: 80px 20px;
+  padding: 48px 20px;
   background: #ffffff;
   position: relative;
   overflow: hidden;
@@ -584,15 +584,15 @@
 
 .why-rajvesta-header {
   text-align: center;
-  margin-bottom: 70px;
+  margin-bottom: 36px;
 }
 
 .why-rajvesta-title {
   font-family: 'Playfair Display', serif;
-  font-size: 2.8rem;
+  font-size: 1.8rem;
   font-weight: 700;
   color: #1a1a1a;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.8rem;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   font-style: normal;
@@ -608,8 +608,8 @@
 .why-rajvesta-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 50px;
-  margin-bottom: 60px;
+  gap: 24px;
+  margin-bottom: 20px;
   align-items: start;
 }
 
@@ -627,9 +627,9 @@
 }
 
 .why-rajvesta-icon {
-  font-size: 3.5rem;
+  font-size: 2rem;
   color: #d4a373;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.6rem;
   font-weight: bold;
   line-height: 1;
   display: block;
@@ -641,19 +641,19 @@
 
 .why-rajvesta-card-title {
   font-family: 'Montserrat', sans-serif;
-  font-size: 1rem;
+  font-size: 0.82rem;
   font-weight: 700;
   color: #1a1a1a;
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.4rem;
   letter-spacing: 1px;
   text-transform: uppercase;
 }
 
 .why-rajvesta-card-description {
   font-family: 'Montserrat', sans-serif;
-  font-size: 0.85rem;
+  font-size: 0.75rem;
   color: #666;
-  line-height: 1.6;
+  line-height: 1.5;
   font-weight: 400;
 }
 
@@ -730,7 +730,7 @@
 
 /* --- CTA Section --- */
 .cta-section {
-  padding: 100px 20px;
+  padding: 60px 20px;
   background: linear-gradient(135deg, #C07946 0%, #B86D38 100%);
   position: relative;
   overflow: hidden;
@@ -774,10 +774,10 @@
 
 .cta-title {
   font-family: 'Montserrat', sans-serif;
-  font-size: 2.8rem;
+  font-size: 2rem;
   font-weight: 700;
   color: #ffffff;
-  margin: 0 0 1.5rem 0;
+  margin: 0 0 1rem 0;
   line-height: 1.2;
   letter-spacing: 2px;
   text-transform: uppercase;
