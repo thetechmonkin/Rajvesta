@@ -20,7 +20,7 @@
   background: none;
   border: none;
   color: #c41e3a;
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1rem;
   cursor: pointer;
   margin-bottom: 20px;
@@ -35,7 +35,7 @@
 }
 
 .packages-list-header h1 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 2.5rem;
   font-weight: 700;
   color: #333;
@@ -43,7 +43,7 @@
 }
 
 .packages-list-header p {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.1rem;
   color: #777;
   margin: 10px 0 0 0;
@@ -67,7 +67,7 @@
   text-align: center;
   padding: 80px 20px;
   color: #999;
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.2rem;
 }
 

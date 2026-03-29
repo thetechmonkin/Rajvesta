@@ -3,7 +3,7 @@
   background: linear-gradient(135deg, #b8945f 0%, #c9a876 100%);
   color: white;
   padding-top: 0;
-  font-family: 'Inter', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
 }
 
 /* Newsletter Section */
@@ -32,7 +32,7 @@
   font-weight: 700;
   margin-bottom: 0.8rem;
   letter-spacing: 0.3px;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
 }
 
 .newsletter-subtitle {
@@ -54,7 +54,7 @@
   border: none;
   border-radius: 4px;
   font-size: 0.95rem;
-  font-family: 'Inter', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   outline: none;
   background: white;
   color: #2d2d2d;
@@ -139,7 +139,7 @@
   font-weight: 700;
   margin-bottom: 1.4rem;
   letter-spacing: 0.3px;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
 }
 
 /* Contact Section */

@@ -45,7 +45,7 @@
   color: #2c2c2c;
   margin: 1rem 0 0.8rem;
   letter-spacing: 0.5px;
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   text-transform: uppercase;
 }
 
@@ -270,7 +270,7 @@
   transition: all 0.3s ease;
   text-transform: uppercase;
   letter-spacing: 0.3px;
-  font-family: 'Inter', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
 }
 
 .btn-know-more {

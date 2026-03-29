@@ -1,6 +1,7 @@
 :root {
   /* FONTS */
-  --font-main: "Inter", sans-serif;
+  --font-heading: 'Bebas Neue', sans-serif;
+  --font-main: 'proxima-nova', 'Nunito Sans', sans-serif;
 
   /* COLORS */
   --color-primary: #0d9488;

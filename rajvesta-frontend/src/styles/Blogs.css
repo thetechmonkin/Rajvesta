@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+/* Fonts loaded via index.html — Bebas Neue + Nunito Sans */
 
 /* ─── PAGE WRAPPER ─────────────────────────────────────────────── */
 .blog-page {
@@ -39,7 +39,7 @@
 }
 
 .blog-hero-eyebrow {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.72rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -50,7 +50,7 @@
 }
 
 .blog-hero-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 3.6rem;
   font-weight: 700;
   color: #ffffff;
@@ -59,7 +59,7 @@
 }
 
 .blog-hero-subtitle {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.3rem;
   font-style: italic;
   color: rgba(255,255,255,0.82);
@@ -78,7 +78,7 @@
 }
 
 .blog-meta-tag {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -90,14 +90,14 @@
 }
 
 .blog-meta-date {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.75rem;
   color: #999;
   letter-spacing: 0.05em;
 }
 
 .blog-meta-read {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.75rem;
   color: #999;
   letter-spacing: 0.05em;
@@ -112,7 +112,7 @@
 }
 
 .blog-lead {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.45rem;
   font-style: italic;
   color: #B8860B;
@@ -123,7 +123,7 @@
 }
 
 .blog-body-text {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.88rem;
   color: #3a3a3a;
   line-height: 1.9;
@@ -145,7 +145,7 @@
 }
 
 .blog-img-caption {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.72rem;
   color: #aaa;
   letter-spacing: 0.08em;
@@ -155,7 +155,7 @@
 
 /* ─── SECTION HEADING ────────────────────────────────────────────── */
 .blog-section-heading {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1.85rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -180,7 +180,7 @@
 }
 
 .blog-pull-quote {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 2rem;
   font-style: italic;
   font-weight: 400;
@@ -229,7 +229,7 @@
 }
 
 .blog-split-eyebrow {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.68rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -239,7 +239,7 @@
 }
 
 .blog-split-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1.6rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -256,7 +256,7 @@
 }
 
 .blog-split-body {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.84rem;
   color: #555;
   line-height: 1.85;
@@ -276,7 +276,7 @@
 }
 
 .blog-tips-header h2 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 2rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -284,7 +284,7 @@
 }
 
 .blog-tips-header p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.1rem;
   font-style: italic;
   color: #B8860B;
@@ -302,7 +302,7 @@
 }
 
 .blog-tip-number {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 2.4rem;
   font-style: italic;
   color: #d4a37366;
@@ -311,7 +311,7 @@
 }
 
 .blog-tip-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -319,7 +319,7 @@
 }
 
 .blog-tip-text {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.78rem;
   color: #666;
   line-height: 1.8;
@@ -349,7 +349,7 @@
 }
 
 .blog-highlight-box h3 {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1.7rem;
   color: #ffffff;
   font-weight: 600;
@@ -357,7 +357,7 @@
 }
 
 .blog-highlight-box p {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.1rem;
   font-style: italic;
   color: rgba(255,255,255,0.88);
@@ -367,7 +367,7 @@
 }
 
 .blog-highlight-btn {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -422,7 +422,7 @@
 }
 
 .blog-dest-label {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.2em;
@@ -433,7 +433,7 @@
 }
 
 .blog-dest-name {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1.2rem;
   color: #ffffff;
   font-weight: 600;
@@ -459,7 +459,7 @@
 }
 
 .blog-dest-sections-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 2.4rem;
   font-weight: 700;
   color: #1a1a1a;
@@ -467,7 +467,7 @@
 }
 
 .blog-dest-sections-sub {
-  font-family: 'Cormorant Garamond', serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.1rem;
   font-style: italic;
   color: #888;
@@ -510,7 +510,7 @@
 }
 
 .blog-dest-hero-label {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.22em;
@@ -521,7 +521,7 @@
 }
 
 .blog-dest-hero-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 2.8rem;
   font-weight: 700;
   color: #ffffff;
@@ -547,7 +547,7 @@
 }
 
 .blog-dest-meta-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1.15rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -560,7 +560,7 @@
 }
 
 .blog-dest-when-badge {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.65rem;
   font-weight: 600;
   letter-spacing: 0.18em;
@@ -613,7 +613,7 @@
 }
 
 .blog-more-dest-title {
-  font-family: 'Playfair Display', serif;
+  font-family: 'Bebas Neue', sans-serif;
   font-size: 1rem;
   font-weight: 600;
   color: #1a1a1a;
@@ -621,7 +621,7 @@
 }
 
 .blog-more-dest-desc {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 0.74rem;
   color: #777;
   line-height: 1.7;

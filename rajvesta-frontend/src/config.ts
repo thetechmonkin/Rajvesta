@@ -1,6 +1,6 @@
 const config = {
   HOME_PAGE: {
-    PUNCH_LINE: "Refined. Reserved. Remarkable.",
+    PUNCH_LINE: "REFINED. RESERVED. REMARKABLE.",
     SLOGAN_LINE1: "Crafting Timeless Journeys",
     SLOGAN_LINE2: "for the Discerning Traveler",
   },
