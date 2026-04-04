@@ -49,7 +49,7 @@ const Header = () => {
 
       {/* Mobile Navigation Dropdown */}
       <div className={`mobileNav ${isMobileMenuOpen ? 'open' : ''}`}>
-        <a href="#about" className="mobileNavLink" onClick={toggleMenu}>ABOUT</a>
+        <Link to="/blogs" className="mobileNavLink" onClick={toggleMenu}>GET INSPIRED</Link>
         <button className="mobileEnquireBtn">ENQUIRE NOW</button>
       </div>
     </header>

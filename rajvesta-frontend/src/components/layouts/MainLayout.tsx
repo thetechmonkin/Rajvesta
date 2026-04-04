@@ -38,7 +38,7 @@ const MainLayout = () => {
             {window.appConfig.HOME_PAGE.SLOGAN_LINE2}
           </p>
           <button className="banner-btn" onClick={() => setIsModalOpen(true)}>
-            Enquire Now
+            Design My Journey
           </button>
         </div>
       </section>

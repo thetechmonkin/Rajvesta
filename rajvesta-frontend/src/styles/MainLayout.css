@@ -35,7 +35,7 @@
   z-index: 10; /* Places text above image */
   max-width: 800px;
   padding: 0 20px;
-  color: #333; /* Dark grey text */
+  color: #333;
 }
 
 .banner-subtitle {
@@ -92,38 +92,44 @@
 /* --- Mobile Responsiveness --- */
 @media (max-width: 768px) {
   .banner-section {
-    /* Reduce height slightly on mobile to prevent extreme zooming */
-    height: 70vh; 
+    height: 100svh;
+    align-items: flex-end;
   }
 
   .banner-image {
-    /* This is the KEY FIX. 
-       '15%' forces the camera to pan to the left side of the image.
-       'center' keeps it vertically aligned. 
-    */
-    object-position: 2% center !important; 
+    object-position: 8% center !important;
   }
 
   .banner-content {
-    /* Move text down slightly so it doesn't cover the Elephant's face */
-    padding-top: 150px; 
-    justify-content: flex-end;
+    padding: 0 24px 52px;
+    max-width: 100%;
+    width: 100%;
   }
 
   .banner-title {
-    font-size: 2.5rem;
+    font-size: 2.6rem;
     line-height: 1.1;
+    color: #e8c97a;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.4);
   }
   
   .banner-subtitle {
     font-size: 1.5rem;
   }
 
-  /* Optional: Make text slightly darker or add a shadow for readability 
-     since the left side of the image might be brighter */
   .banner-description {
-     font-weight: 600;
-     color: #222;
+    font-size: 1rem;
+    color: rgba(255,255,255,0.9);
+    font-weight: 500;
+    text-shadow: 0 1px 6px rgba(0,0,0,0.5);
+    margin-bottom: 2rem;
+  }
+
+  .banner-btn {
+    width: 100%;
+    padding: 16px;
+    font-size: 1rem;
+    border-radius: 6px;
   }
 }
 
@@ -320,13 +326,11 @@
 }
 
 .why-we-do-accent {
-  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1rem;
-  font-weight: 400;
+  font-weight: 600;
   color: #1a1a1a;
   margin-bottom: 0.6rem;
   letter-spacing: 0.3px;
-  letter-spacing: 2.25px;
 }
 
 .why-we-do-closing {
