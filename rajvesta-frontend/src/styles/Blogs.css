@@ -1,4 +1,4 @@
-/* Fonts loaded via index.html — Bebas Neue + Nunito Sans */
+/* Fonts loaded via index.html — AlternateGotNo1D + Nunito Sans */
 
 /* ─── PAGE WRAPPER ─────────────────────────────────────────────── */
 .blog-page {
@@ -50,12 +50,13 @@
 }
 
 .blog-hero-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 3.6rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #ffffff;
   line-height: 1.15;
   margin-bottom: 18px;
+  letter-spacing: 2.25px;
 }
 
 .blog-hero-subtitle {
@@ -155,12 +156,13 @@
 
 /* ─── SECTION HEADING ────────────────────────────────────────────── */
 .blog-section-heading {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.85rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin: 56px 0 8px;
   line-height: 1.2;
+  letter-spacing: 2.25px;
 }
 
 .blog-section-rule {
@@ -239,12 +241,13 @@
 }
 
 .blog-split-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.6rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   line-height: 1.25;
   margin-bottom: 8px;
+  letter-spacing: 2.25px;
 }
 
 .blog-split-rule {
@@ -276,11 +279,12 @@
 }
 
 .blog-tips-header h2 {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 2rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 10px;
+  letter-spacing: 2.25px;
 }
 
 .blog-tips-header p {
@@ -311,11 +315,12 @@
 }
 
 .blog-tip-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 10px;
+  letter-spacing: 2.25px;
 }
 
 .blog-tip-text {
@@ -349,11 +354,12 @@
 }
 
 .blog-highlight-box h3 {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.7rem;
   color: #ffffff;
-  font-weight: 600;
+  font-weight: 400;
   margin-bottom: 12px;
+  letter-spacing: 2.25px;
 }
 
 .blog-highlight-box p {
@@ -433,10 +439,11 @@
 }
 
 .blog-dest-name {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.2rem;
   color: #ffffff;
-  font-weight: 600;
+  font-weight: 400;
+  letter-spacing: 2.25px;
 }
 
 /* ─── FINAL SECTION ──────────────────────────────────────────────── */
@@ -459,11 +466,12 @@
 }
 
 .blog-dest-sections-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 2.4rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 12px;
+  letter-spacing: 2.25px;
 }
 
 .blog-dest-sections-sub {
@@ -521,11 +529,12 @@
 }
 
 .blog-dest-hero-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 2.8rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #ffffff;
   line-height: 1.15;
+  letter-spacing: 2.25px;
 }
 
 /* Hotels + When two-column */
@@ -547,12 +556,13 @@
 }
 
 .blog-dest-meta-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.15rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 10px;
   line-height: 1.3;
+  letter-spacing: 2.25px;
 }
 
 .blog-dest-when-card {
@@ -613,11 +623,12 @@
 }
 
 .blog-more-dest-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 8px;
+  letter-spacing: 2.25px;
 }
 
 .blog-more-dest-desc {

@@ -39,13 +39,14 @@
 }
 
 .syj-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 2rem;
-  font-weight: 700;
+  font-family: 'AlternateGotNo1D', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
   color: #2c2c2c;
   letter-spacing: 0.5px;
   text-transform: uppercase;
   margin: 0;
+  letter-spacing: 2.25px;
 }
 
 /* ===========================
@@ -310,13 +311,14 @@
 }
 
 .journey-card-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'proxima-nova', 'Nunito Sans', sans-serif;
   font-size: 1.8rem;
-  font-weight: 700;
+  font-weight: 400;
   margin: 0 0 12px 0;
   color: white;
   text-transform: uppercase;
   letter-spacing: 0.2px;
+  letter-spacing: 2.25px;
 }
 
 .journey-card-description {

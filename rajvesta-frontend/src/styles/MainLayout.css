@@ -1,5 +1,5 @@
 /* Import Google Fonts to match the screenshot */
-/* Fonts loaded via index.html — Bebas Neue + Nunito Sans */
+/* Fonts loaded via index.html — AlternateGotNo1D + Nunito Sans */
 
 .banner-section {
   position: relative;
@@ -40,14 +40,15 @@
 
 .banner-subtitle {
   display: block;
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 2.5rem;
   color: #4a4a4a;
   margin-bottom: -10px; /* Pulls the title closer */
+  letter-spacing: 2.25px;
 }
 
 .banner-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 5rem;
   font-weight: 400;
   font-style: italic;
@@ -56,6 +57,7 @@
   line-height: 1.2;
   letter-spacing: 2px;
   text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  letter-spacing: 2.25px;
 }
 
 .banner-description {
@@ -153,14 +155,15 @@
 }
 
 .intro-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.5rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #2c2c2c;
   margin-bottom: 0.6rem;
   line-height: 1.2;
   text-align: center;
   letter-spacing: 0.5px;
+  letter-spacing: 2.25px;
 }
 
 .intro-divider {
@@ -280,13 +283,14 @@
 }
 
 .why-we-do-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.8rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 0.6rem;
   letter-spacing: 0.5px;
   line-height: 1.2;
+  letter-spacing: 2.25px;
 }
 
 .why-we-do-divider {
@@ -316,12 +320,13 @@
 }
 
 .why-we-do-accent {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1rem;
-  font-weight: 600;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 0.6rem;
   letter-spacing: 0.3px;
+  letter-spacing: 2.25px;
 }
 
 .why-we-do-closing {
@@ -588,14 +593,15 @@
 }
 
 .why-rajvesta-title {
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
   font-size: 1.8rem;
-  font-weight: 700;
+  font-weight: 400;
   color: #1a1a1a;
   margin-bottom: 0.8rem;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   font-style: normal;
+  letter-spacing: 2.25px;
 }
 
 .why-rajvesta-divider {

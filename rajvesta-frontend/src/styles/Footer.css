@@ -29,10 +29,11 @@
 
 .newsletter-title {
   font-size: 2rem;
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 0.8rem;
   letter-spacing: 0.3px;
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
+  letter-spacing: 2.25px;
 }
 
 .newsletter-subtitle {
@@ -136,10 +137,11 @@
 
 .footer-title {
   font-size: 1.3rem;
-  font-weight: 700;
+  font-weight: 400;
   margin-bottom: 1.4rem;
   letter-spacing: 0.3px;
-  font-family: 'Bebas Neue', sans-serif;
+  font-family: 'AlternateGotNo1D', sans-serif;
+  letter-spacing: 2.25px;
 }
 
 /* Contact Section */
