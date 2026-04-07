@@ -1,6 +1,9 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import bannerImg from "../../assets/images/banner.png";
+// import bannerImg from "../../assets/images/banner.png";
+// import bannerImgNew from "../../assets/images/banner2.jpeg"
+import bannerImgNew2 from "../../assets/images/banner3.jpeg"
+import bannerMobile from "../../assets/images/banner-mobile.jpeg"
 import kerlaImg from "../../assets/images/kerla-culture.jpeg";
 import badrinathImg from "../../assets/images/badrinath_tile.png";
 import "../../styles/MainLayout.css";
@@ -20,11 +23,14 @@ const MainLayout = () => {
       <section className="banner-section">
         {/* Background Image Wrapper */}
         <div className="banner-image-wrapper">
-          <img
-            src={bannerImg}
-            alt="landing banner image"
-            className="banner-image"
-          />
+          <picture>
+            <source media="(max-width: 768px)" srcSet={bannerMobile} />
+            <img
+              src={bannerImgNew2}
+              alt="landing banner image"
+              className="banner-image"
+            />
+          </picture>
         </div>
 
         {/* Text Content Overlay */}
