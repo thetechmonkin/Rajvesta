@@ -423,7 +423,7 @@ const config = {
   CTA_SECTION: {
     TITLE: "Have questions? We have the answers.",
     SUBTITLE: "Together, let’s create a journey that speaks to your soul.",
-    CTA_TEXT: "Create Your Journey",
+    CTA_TEXT: "CREATE YOUR JOURNEY",
     DESCRIPTION: "Connect with our expert curators today and discover why thousands of discerning travelers trust Rajvesta for their most meaningful adventures.",
   },
 };
